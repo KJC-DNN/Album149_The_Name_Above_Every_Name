@@ -47,10 +47,10 @@ All Glory to Lord Jesus Christ.
 # Published
 1. GitHub: https://github.com/KJC-DNN/Album149_The_Name_Above_Every_Name/releases/tag/149.0.0
 2. Archive: album-149-the-name-above-every-name-main-cover
-3. Zenodo: 
+3. Zenodo: https://doi.org/10.5281/zenodo.25554576
 
 # Instrumental
 ## Published
 1. GitHub: https://github.com/KJC-DNN/Album149_Instrumentals_The_Name_Above_Every_Name/releases/tag/149.0.0
 2. Archive: album-149-instrumentals-the-name-above-every-name-cover
-3. Zenodo: 
+3. Zenodo: https://doi.org/10.5281/zenodo.25554296
